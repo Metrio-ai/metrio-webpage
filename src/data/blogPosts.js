@@ -5,6 +5,81 @@
 
 export const blogPosts = [
   {
+    slug: 'que-revisar-antes-de-comprar-un-proyecto-de-ia',
+    title: 'Qué revisar antes de comprar un proyecto de IA',
+    description: 'Lista práctica para revisar un proyecto de IA antes de comprarlo: problema, datos, supervisión humana, entrega y cómo saber si ha servido. Sin cifras prometidas.',
+    author: 'Metrio Consulting',
+    date: '2026-12-06',
+    timestamp: '20261206',
+    image: '/blog/asesoria-tecnologica.webp',
+    imageAlt: 'Revisión de un encargo de inteligencia artificial antes de contratarlo',
+    content: `Comprar un proyecto de IA se decide antes de elegir la herramienta. Si el encargo no dice qué trabajo cambia, de dónde salen los datos y quién revisa la salida, el precio es lo de menos.
+
+Esta es una lista para usar en la conversación con un equipo interno o con una consultora. No es un dictamen legal ni una promesa de resultado.
+
+## 1. El problema, por escrito
+
+Pide una descripción corta:
+
+- Qué tarea se quiere cambiar.
+- Quién la hace hoy.
+- Qué queda fuera del encargo.
+
+"Poner IA" no es un problema. Un problema es, por ejemplo, clasificar documentos que hoy se leen a mano, o preparar un borrador que alguien del equipo ya revisa.
+
+## 2. Los datos que de verdad se van a usar
+
+Antes de firmar, tiene que estar claro:
+
+- Qué sistema guarda esa información (correo, ERP, carpetas, CRM).
+- Quién puede autorizar el acceso.
+- Si hay datos personales, de salud, de clientes o secretos de la empresa.
+- Qué se hace si la fuente está incompleta o desactualizada.
+
+Sin ese acceso acordado, el proyecto se para al principio. Tampoco hace falta volcar todo el histórico por si acaso.
+
+## 3. Qué decide una persona
+
+Conviene separar tres niveles:
+
+- El sistema propone y una persona aprueba.
+- El sistema hace una tarea mecánica y una persona mira las excepciones.
+- El sistema actúa solo.
+
+El tercer nivel exige otra conversación: qué error es aceptable y quién responde. Para un primer proyecto, casi siempre basta el primero o el segundo.
+
+## 4. Qué se entrega al terminar
+
+Pregunta qué se queda en la empresa:
+
+- El código, los prompts o la configuración, si existen.
+- Las cuentas y los permisos, a nombre de la empresa.
+- Una nota corta de cómo se usa y cómo se apaga.
+- Qué pasa si más adelante se cambia de proveedor o de modelo.
+
+Un acceso que solo funciona mientras dura el contrato no es lo mismo que una entrega.
+
+## 5. Cómo se sabrá si ha servido
+
+Acuerda una señal que se pueda observar. No hace falta una cifra prometida de antemano. Sirven señales como estas:
+
+- La tarea concreta se hace en el flujo real, no solo en una demo.
+- Hay un sitio donde mirar los casos que el sistema no resolvió.
+- El equipo que lo usa sabe qué no debe introducir en la herramienta.
+
+Si no se puede observar, no se puede dar el proyecto por cerrado.
+
+## 6. Uso interno mínimo
+
+Antes de ampliar el uso, el equipo necesita tres reglas simples: qué herramientas están permitidas, qué información no se introduce y a quién se avisa si algo sale mal. La formación y el Reglamento europeo de IA importan en ese marco; no sustituyen a esta lista. El enfoque de formación está en [Formación para empresas](/formacion-empresas).
+
+## Qué no cubre esta lista
+
+No sustituye a un contrato, a una revisión de protección de datos ni a una auditoría. Sirve para no comprar un proyecto indefinido.
+
+Si quieres pasar un encargo concreto por estos puntos, [reserva una llamada](/contact).`
+  },
+  {
     slug: 'formacion-ia-empresas-prioridad-2026',
     title: 'Por qué la formación en IA para empresas es prioritaria en 2026',
     description: 'La IA ya está en el día a día. Sin formación, el riesgo es doble: bajo aprovechamiento y incumplimiento. Por qué la AI literacy es una prioridad estratégica.',
