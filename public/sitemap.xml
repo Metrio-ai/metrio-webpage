@@ -43,6 +43,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://metrio.es/privacidad</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://metrio.es/trabaja-con-nosotros</loc>
     <lastmod>2026-08-05</lastmod>
     <changefreq>monthly</changefreq>

@@ -1,0 +1,100 @@
+.privacyPage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.privacyMain {
+  flex: 1;
+  padding-bottom: var(--section-padding-y);
+}
+
+.privacyHero {
+  padding: clamp(2.5rem, 5vw, 4rem) var(--section-padding-x) var(--space-8);
+  background: linear-gradient(180deg, var(--color-bg-subtle) 0%, var(--color-bg-elevated) 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.privacyHeroInner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.privacyHeroLabel {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: var(--space-4);
+}
+
+.privacyHeroTitle {
+  font-size: clamp(var(--text-3xl), 5vw, var(--text-5xl));
+  font-weight: var(--font-bold);
+  color: var(--color-text-strong);
+  line-height: var(--leading-tight);
+  margin-bottom: var(--space-4);
+  letter-spacing: -0.02em;
+}
+
+.privacyHeroLead,
+.privacyUpdated {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+  line-height: var(--leading-normal);
+}
+
+.privacyUpdated {
+  margin-top: var(--space-4);
+  font-size: var(--text-sm);
+}
+
+.privacyArticle {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 3rem) var(--section-padding-x) 0;
+  color: var(--color-text);
+}
+
+.privacyArticle section + section {
+  margin-top: var(--space-8);
+}
+
+.privacyArticle h2 {
+  font-size: var(--text-2xl);
+  color: var(--color-text-strong);
+  margin-bottom: var(--space-3);
+  letter-spacing: -0.02em;
+}
+
+.privacyArticle h3 {
+  font-size: var(--text-lg);
+  color: var(--color-text-strong);
+  margin: var(--space-5) 0 var(--space-2);
+}
+
+.privacyArticle p,
+.privacyArticle li {
+  line-height: var(--leading-normal);
+  color: var(--color-text-muted);
+}
+
+.privacyArticle p + p,
+.privacyArticle ul {
+  margin-top: var(--space-3);
+}
+
+.privacyArticle ul {
+  padding-left: 1.2rem;
+}
+
+.privacyArticle li + li {
+  margin-top: var(--space-2);
+}
+
+.privacyArticle a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

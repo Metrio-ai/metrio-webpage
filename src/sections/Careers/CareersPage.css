@@ -244,6 +244,19 @@
   border-color: var(--color-accent);
 }
 
+.formPrivacyNote {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-text-muted);
+}
+
+.formPrivacyNote a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .careersSubmitBtn {
   display: inline-flex;
   align-items: center;

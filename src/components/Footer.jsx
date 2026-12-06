@@ -180,6 +180,7 @@ function Footer () {
             &copy; {copyrightYears} Metrio Consulting · Valencia, España · Consultoría IA, automatización y BI
           </p>
           <div className="footerBottomLinks">
+            <Link to="/privacidad">Privacidad</Link>
             <Link to="/faq">FAQ</Link>
             <Link to="/contact">Contacto</Link>
             <a href={`mailto:${METRIO_EMAIL}`}>Email</a>

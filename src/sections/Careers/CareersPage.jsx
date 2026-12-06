@@ -302,6 +302,10 @@ function CareersPage () {
                 {submitError && (
                   <p className="formStatus formStatus--error" role="alert">{submitError}</p>
                 )}
+                <p className="formPrivacyNote">
+                  Usamos estos datos solo para valorar tu candidatura.{' '}
+                  <Link to="/privacidad">Política de privacidad</Link>.
+                </p>
                 <button type="submit" className="careersSubmitBtn" disabled={sending}>
                   {sending ? 'Enviando…' : 'Enviar candidatura'}
                   <span className="material-icons" aria-hidden="true">send</span>
