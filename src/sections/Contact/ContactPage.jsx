@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 import Layout from '../../components/Layout'
 import CalEmbed from '../../components/CalEmbed'
 import ExpandableFaqSection, { buildFaqSchemaJsonLd } from '../../components/ExpandableFaqSection'
@@ -268,6 +269,10 @@ const ContactPage = () => {
                 </div>
               )}
 
+              <p className="formPrivacyNote">
+                Al enviar, tratamos estos datos para responderte.{' '}
+                <Link to="/privacidad">Política de privacidad</Link>.
+              </p>
               <button type="submit" className="formButton" disabled={formStatus === 'sending'}>
                 {formStatus === 'sending' ? 'Enviando…' : 'Enviar mensaje'}
               </button>

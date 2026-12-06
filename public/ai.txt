@@ -7,3 +7,4 @@ Formación: https://metrio.es/formacion-empresas
 Documento completo: https://metrio.es/llms.txt
 Web: https://metrio.es
 Contacto: hola@metrio.es
+Privacidad: https://metrio.es/privacidad

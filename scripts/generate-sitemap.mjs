@@ -31,6 +31,7 @@ const urls = [
   entry(`${SITE}/clientes`, '0.85'),
   entry(`${SITE}/blog`, '0.9', 'weekly'),
   entry(`${SITE}/contact`, '0.8'),
+  entry(`${SITE}/privacidad`, '0.4', 'yearly'),
   entry(`${SITE}/trabaja-con-nosotros`, '0.85'),
   entry(`${SITE}/faq`, '0.85'),
   ...FAQ_TOPICS.map((t) => entry(`${SITE}/faq/${t.slug}`, '0.82')),

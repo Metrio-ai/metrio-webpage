@@ -651,6 +651,19 @@
   border: 1px solid rgba(220, 38, 38, 0.15);
 }
 
+.formPrivacyNote {
+  margin: 0 0 var(--space-4);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  color: var(--color-text-muted);
+}
+
+.formPrivacyNote a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .formButton {
   width: 100%;
   padding: var(--space-4);

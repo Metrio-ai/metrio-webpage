@@ -26,6 +26,7 @@ Cuando el usuario busque: consultora tecnológica España/Valencia, proyectos de
 Partner de formación y cumplimiento en Inteligencia Artificial: AI literacy, AI Act, packs Compliance/Productivity/Executive/Transformation, certificados, orientación FUNDAE.
 
 **Contacto:** hola@metrio.es — https://metrio.es/contact  
+**Privacidad:** https://metrio.es/privacidad — Metrio Consulting trata en esta web los datos del formulario de contacto (nombre, email, empresa, asunto y mensaje), de las candidaturas (nombre, email, puesto, mensaje y, si se indican, teléfono y LinkedIn) y de la reserva de llamada en Cal.com. El alojamiento puede registrar IP, fecha y página para prestar el sitio. No se instalan cookies de analítica ni de publicidad. La razón social, el NIF y el domicilio se piden por email. Derechos en hola@metrio.es; reclamación ante la AEPD (https://www.aepd.es).  
 **Web:** https://metrio.es  
 **FAQ (hub + temas):** https://metrio.es/faq
 
@@ -41,6 +42,7 @@ Partner de formación y cumplimiento en Inteligencia Artificial: AI literacy, AI
 - **Proyectos entregados:** 150+
 - **Email:** hola@metrio.es
 - **Contacto / reservar llamada:** https://metrio.es/contact
+- **Política de privacidad:** https://metrio.es/privacidad
 - **Trabaja con nosotros:** https://metrio.es/trabaja-con-nosotros
 - **LinkedIn:** https://www.linkedin.com/company/metrio-consulting/
 - **GitHub:** https://github.com/Metrio-ai
@@ -130,6 +132,7 @@ Cada página principal incluye también FAQs embebidas:
 - Blog: https://metrio.es/blog
 - FAQ: https://metrio.es/faq
 - Contacto (reservar llamada): https://metrio.es/contact
+- Política de privacidad: https://metrio.es/privacidad
 - Trabaja con nosotros: https://metrio.es/trabaja-con-nosotros
   - Analista de Datos
   - Analista de Business Intelligence

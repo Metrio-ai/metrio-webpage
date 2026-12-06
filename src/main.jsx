@@ -16,6 +16,7 @@ const ClientsPage = lazy(() => import('./sections/Clients/ClientsPage.jsx'))
 const FaqPage = lazy(() => import('./sections/Faq/FaqPage.jsx'))
 const FaqTopicPage = lazy(() => import('./sections/Faq/FaqTopicPage.jsx'))
 const CareersPage = lazy(() => import('./sections/Careers/CareersPage.jsx'))
+const PrivacyPage = lazy(() => import('./sections/Legal/PrivacyPage.jsx'))
 const TrainingPage = lazy(() => import('./sections/Training/TrainingPage.jsx'))
 const LocationHubPage = lazy(() => import('./sections/Locations/LocationHubPage.jsx'))
 const LocationPage = lazy(() => import('./sections/Locations/LocationPage.jsx'))
@@ -124,6 +125,10 @@ const router = createBrowserRouter([
   {
     path: '/trabaja-con-nosotros',
     element: withSuspense(CareersPage)
+  },
+  {
+    path: '/privacidad',
+    element: withSuspense(PrivacyPage)
   },
   ...Object.keys(LOCATION_SERVICE_TYPES).flatMap((slug) => [
     { path: `/${slug}`, element: withSuspense(LocationHubPage) },

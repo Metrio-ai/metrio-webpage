@@ -186,6 +186,32 @@
   </script>
   <link rel="alternate" type="text/plain" href="https://metrio.es/llms.txt" title="Metrio Consulting — contexto para IA" />
   <link rel="alternate" type="text/plain" href="https://metrio.es/ai.txt" title="Metrio Consulting — resumen para IA" />
+  <script>
+    (function () {
+      var path = (location.pathname || '/').replace(/\/+$/, '') || '/'
+      if (path !== '/privacidad') return
+      var title = 'Política de privacidad | Metrio Consulting'
+      var description = 'Política de privacidad de metrio.es: qué datos recoge Metrio Consulting, para qué, durante cuánto tiempo y cómo ejercer tus derechos.'
+      var url = 'https://metrio.es/privacidad'
+      document.title = title
+      var desc = document.querySelector('meta[name="description"]')
+      if (desc) desc.setAttribute('content', description)
+      var canon = document.querySelector('link[rel="canonical"]')
+      if (canon) canon.setAttribute('href', url)
+      var alt = document.querySelector('link[rel="alternate"][hreflang="es"]')
+      if (alt) alt.setAttribute('href', url)
+      ;[
+        ['meta[property="og:title"]', title],
+        ['meta[property="og:description"]', description],
+        ['meta[property="og:url"]', url],
+        ['meta[name="twitter:title"]', title],
+        ['meta[name="twitter:description"]', description]
+      ].forEach(function (pair) {
+        var el = document.querySelector(pair[0])
+        if (el) el.setAttribute('content', pair[1])
+      })
+    })()
+  </script>
   <style id="hero-critical">
     #hero-static .heroContainer {
       display: flex;
@@ -279,13 +305,16 @@
     <p>Empresa consultora tecnológica que diseña e implementa soluciones de datos, IA y automatización con entregables en producción en España e internacional.</p>
     <h2>Proyectos de consultoría tecnológica</h2>
     <p>IA aplicada, automatización, BI, asesoría tecnológica, transformación digital y desarrollo de producto digital.</p>
+    <h2>Política de privacidad</h2>
+    <p>Metrio Consulting trata en metrio.es los datos enviados en el contacto, en una candidatura o al reservar una llamada. No vende datos ni instala cookies de analítica o publicidad. Los derechos se ejercen en hola@metrio.es. Texto completo: <a href="https://metrio.es/privacidad">metrio.es/privacidad</a>.</p>
     <nav>
       <a href="https://metrio.es/">Inicio</a> |
       <a href="https://metrio.es/services">Servicios</a> |
       <a href="https://metrio.es/clientes">Clientes</a> |
       <a href="https://metrio.es/blog">Blog</a> |
       <a href="https://metrio.es/faq">FAQ</a> |
-      <a href="https://metrio.es/contact">Contacto</a>
+      <a href="https://metrio.es/contact">Contacto</a> |
+      <a href="https://metrio.es/privacidad">Privacidad</a>
     </nav>
   </noscript>
   <script type="module" src="/src/main.jsx"></script>
